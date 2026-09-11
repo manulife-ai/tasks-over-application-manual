@@ -1,0 +1,5 @@
+baseline,icd_experiment_id,legal_experiment_id,icd_exact_match,icd_precision,icd_recall,icd_primary_diagnosis_accuracy,legal_exact_match,legal_mean_absolute_error,result_source
+Single-pass RAG,icd-single-pass-rag,legal-single-pass-rag,0.01,0.52,0.33,0.427,0.075,2.87,paper_table
+Agentic RAG,icd-agentic-rag,legal-agentic-rag,0.01,0.59,0.37,0.457,0.11,2.80,paper_table
+ReAct-style tool use,icd-react-style-tool-use,legal-react-style-tool-use,0.01,0.5888,0.2682,0.20,0.155,3.04,paper_table
+Agent harness,icd-deepagents,legal-deepagents,0.007,0.599,0.274,0.501,0.145,2.34,paper_table

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+.pytest_cache/
+mlruns/
+.tam_indices/
+data/mimic/staging/
+data/mimic/mimic_icd10_note_dataset_2017_2019_strict.csv
+data/mimic/mimic_icd10_note_dataset_2017_2019_strict_summary.json
