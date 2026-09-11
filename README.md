@@ -8,6 +8,8 @@ The complete 200-case legal benchmark, all public manuals, and the paper's sampl
 
 The ICD experiments use a random 1,000-case sample with seed `42`. The standalone evaluators use those settings by default. The reported paper results are preserved in [`results/paper_results.csv`](results/paper_results.csv).
 
+**Dataset:** The complete benchmark is also available on HuggingFace: [manulife/tam-benchmarks](https://huggingface.co/datasets/manulife/tam-benchmarks)
+
 ## Reported Results
 
 | Baseline | ICD EM | ICD Precision | ICD Recall | ICD Primary Dx | Legal EM | Legal MAE |
